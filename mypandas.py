@@ -18,3 +18,5 @@ print(pols.iloc[0:0])
 print(pols.iloc[1:0])
 print(pols.iloc[0:2])
 print(pols.iloc[1:2])
+
+#este es un comentario de pruebas 
