@@ -7,7 +7,7 @@ import pandas as pd
 #print(df.head())
 
 # Leer archivo Excel
-df_excel = pd.read_excel("D:\\tempo_ai\\pycourse\\noprinted.xlsx")
+df_excel = pd.read_excel("D:\\tempo_ai\\pycourse\\ibmpycourse\\noprinted.xlsx")
 print("\n=== Primeras filas del Excel ===")
 #print(df_excel.head())
 
