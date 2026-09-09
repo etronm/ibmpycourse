@@ -2,13 +2,13 @@ import pandas as pd
 
 
 # Leer archivo CSV
-#df = pd.read_csv("D:\\tempo_ai\\pycourse\\Product_sales.csv")
-#print("=== Primeras filas del CSV ===")
-#print(df.head())
+df = pd.read_csv(".\\Product_sales.csv")
+print("=== Primeras filas del CSV ===")
+print(df.head())
 
 # Leer archivo Excel
-df_excel = pd.read_excel("D:\\tempo_ai\\pycourse\\ibmpycourse\\noprinted.xlsx")
-print("\n=== Primeras filas del Excel ===")
+#df_excel = pd.read_excel("D:\\tempo_ai\\pycourse\\ibmpycourse\\noprinted.xlsx")
+#print("\n=== Primeras filas del Excel ===")
 #print(df_excel.head())
 
 pols = df_excel[['POLICYNUMBER', 'JOBNUMBER']]
